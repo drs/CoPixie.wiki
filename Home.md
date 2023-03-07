@@ -16,6 +16,10 @@ pip install skimage numpy pandas configobj ansi2html PyQt6
 
 DCTracker can be downloaded from [this GitHub repository](https://github.com/drs/DCTracker/releases). 
 
+# Usage 
+
+DCTracker can be run using a simple GUI or by command line. To open the GUI, simply launch DCTracker script from the operation system interface or run DCTracker from the terminal without arguments. 
+
 # Publications
 
 DCTracker is not yet published, but we expect it to be published soon. 
