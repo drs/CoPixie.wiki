@@ -4,7 +4,17 @@ DCTracker was developed for Dual-Cam imaging movies analysis. It was developed t
 
 # Download and installation
 
-DCTracker can be downloaded from [this GitHub repository](https://github.com/drs/DCTracker). Installation instructions are available on this Wiki. 
+## Requirements
+
+DCTracker needs Python 3 and a few Python modules. A recent Python version should be installed on Linux or macOS computer. For Windows OS, the latest Python 3 version can be downloaded from [Python](https://www.python.org/). Python modules needs to be installed using pip.  
+
+```
+pip install skimage numpy pandas configobj ansi2html PyQt6
+```
+
+## Installation
+
+DCTracker can be downloaded from [this GitHub repository](https://github.com/drs/DCTracker/releases). 
 
 # Publications
 
