@@ -1,4 +1,4 @@
-# Introduction
+# Summary
 
 Single-particle imaging and tracking can be combined with colocalization analysis to study the dynamic interactions between macromolecules in living cells. CoPixie is a software that identifies colocalization events between single-particle tracks in multiple channels. CoPixie handles image processing in batch of multiple datasets, each containing two or more image channels, according to a configuration file provided by the user. Input files can be movies with tracking information or still images. The output of CoPixie consists of tables of colocalization events for each dataset. Notably, CoPixie identifies which segments of the particles tracks colocalize and also ouputs information on gaps in colocalization and absence of colocalisation. 
 
