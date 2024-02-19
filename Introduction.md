@@ -50,6 +50,10 @@ Example:
 CoPixie -c path/to/config.cfg -m path/to/metadata.csv -o path/to/output_directory
 ```
 
+### Example dataset
+
+Typical analysis are described in the manuscript supplementary material. To replicate this analysis, download the [Beads tracking dataset](https://doi.org/10.6084/m9.figshare.25246036). This dataset contains the metadata, configuration files and the input files. Before running CoPixie, the path in the Metadata must be changed to the full path of the `CoPixie-Beads/Input` directory (ex. `C:\Users\Username\Downloads\CoPixie-Beads\Input`). Analysis can then be run using the CoPixie GUI with the provided configuration files. The expected results for each configuration files are also available in the `Output` directories. 
+
 # Contact
 
 For questions, suggestions, comments, or bug reports, please use [the GitHub Issues](https://github.com/drs/CoPixie/issues) page. We appreciate your feedback and contributions!
