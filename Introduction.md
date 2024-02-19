@@ -52,7 +52,11 @@ CoPixie -c path/to/config.cfg -m path/to/metadata.csv -o path/to/output_director
 
 ### Example dataset
 
-Typical analysis are described in the manuscript supplementary material. To replicate this analysis, download the [Beads tracking dataset](https://doi.org/10.6084/m9.figshare.25246036). This dataset contains the metadata, configuration files and the input files. Before running CoPixie, the path in the Metadata must be changed to the full path of the `CoPixie-Beads/Input` directory (ex. `C:\Users\Username\Downloads\CoPixie-Beads\Input`). Analysis can then be run using the CoPixie GUI with the provided configuration files. The expected results for each configuration files are also available in the `Output` directories. 
+The procedures for typical analyses are detailed in the supplementary material of the manuscript. To replicate these analyses, you can download the [Beads tracking dataset](https://doi.org/10.6084/m9.figshare.25246036). This dataset contains metadata, configuration files, and input files necessary for the analysis.
+
+Before executing CoPixie, it is essential to update the path in the Metadata to the full directory path of the `CoPixie-Beads/Input` directory (e.g., `C:\Users\Username\Downloads\CoPixie-Beads\Input`). Following this adjustment, the CoPixie GUI can be utilized to run the analysis, utilizing the provided configuration files.
+
+The anticipated results for each configuration file can be found in the corresponding `Output` directories. These directories contain the outcome of the analysis based on the specified configurations.
 
 # Contact
 
