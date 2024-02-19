@@ -40,9 +40,9 @@ CoPixie -c CONFIG -m METADATA [-o OUTPUT]
 
 Parameters:
 
-`-c`: Path to the configuration file specifying analysis settings.
-`-m`: Path to the metadata file (CSV format) containing information about the imaging movies.
-`-o`: Optional parameter to specify the output directory for the analysis results.
+`-c`: Path to the configuration file specifying analysis settings.  
+`-m`: Path to the metadata file (CSV format) containing information about the imaging movies.  
+`-o`: Optional parameter to specify the output directory for the analysis results.  
 
 Example:
 
