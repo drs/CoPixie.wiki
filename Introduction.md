@@ -58,6 +58,10 @@ Before executing CoPixie, it is essential to update the path in the Metadata to 
 
 The anticipated results for each configuration file can be found in the corresponding `Output` directories. These directories contain the outcome of the analysis based on the specified configurations.
 
+# Citation
+
+A preprint for this work is available on bioRxiv : Prince S., Maguemoun K., Ferdebouh M., Querido E., Derumier A., Chartrand P. Single-particle track colocalization using CoPixie reveals the impact of cancer-associated POT1 mutations on telomerase-telomere interactions. https://doi.org/10.1101/2024.02.19.580537
+
 # Contact
 
 For questions, suggestions, comments, or bug reports, please use [the GitHub Issues](https://github.com/drs/CoPixie/issues) page. We appreciate your feedback and contributions!
